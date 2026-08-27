@@ -25,14 +25,14 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="text-xl font-bold text-white hover:text-cyan-400 transition-colors">
-              David Oshila
+              OshilaTech
             </Link>
             <p className="text-gray-400 text-sm mt-2">
               Full-Stack Developer & AI Enthusiast building the future with AI, Full-Stack, and Mobile solutions.
             </p>
             <div className="flex gap-4 mt-4">
               <a
-                href="#"
+                href="https://github.com/Oshila"
                 className="text-gray-400 hover:text-cyan-400 transition-colors"
                 aria-label="GitHub"
               >

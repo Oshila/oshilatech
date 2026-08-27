@@ -37,7 +37,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <span className="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">
-              David Oshila
+              OshilaTech
             </span>
             <span className="w-1 h-1 bg-cyan-500 rounded-full" />
             <span className="text-sm text-gray-400">Developer & Designer</span>

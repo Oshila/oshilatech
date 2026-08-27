@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import SectionTitle from '@/components/shared/SectionTitle';
 
 export const metadata: Metadata = {
-  title: 'About Me | David Oshila',
+  title: 'About Me | David Oshilaru',
   description: 'Learn about David Oshila, a Full-Stack Developer & AI Enthusiast specializing in AI, Full-Stack Development, and App Development.',
 };
 

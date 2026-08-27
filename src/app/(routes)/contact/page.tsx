@@ -87,7 +87,7 @@ export default function ContactPage() {
             <div className="glass p-6 rounded-2xl">
               <h4 className="font-semibold mb-3">Connect on Social</h4>
               <div className="flex gap-4">
-                <a href="#" className="text-gray-400 hover:text-cyan-400 transition-colors">
+                <a href="https://github.com/Oshila" className="text-gray-400 hover:text-cyan-400 transition-colors">
                   GitHub
                 </a>
                 <a href="#" className="text-gray-400 hover:text-cyan-400 transition-colors">

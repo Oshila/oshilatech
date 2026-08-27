@@ -36,7 +36,7 @@ export default function Hero() {
         >
           <span className="text-white">David</span>
           <br />
-          <span className="text-gradient">Oshila</span>
+          <span className="text-gradient">Oshilaru</span>
         </motion.h1>
 
         <motion.p
